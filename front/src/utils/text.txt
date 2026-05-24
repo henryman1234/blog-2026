@@ -1,0 +1,19 @@
+<InfiniteScroll
+  dataLength={items.length}
+  next={fetchMore}
+  hasMore={hasMore}
+  loader={<p>Loading...</p>}
+  pullDownToRefresh
+  pullDownToRefreshThreshold={50}
+  refreshFunction={refreshList}
+  pullDownToRefreshContent={
+    <h3 style={{ textAlign: 'center' }}>&#8595; Pull down to refresh</h3>
+  }
+  releaseToRefreshContent={
+    <h3 style={{ textAlign: 'center' }}>&#8593; Release to refresh</h3>
+  }
+>
+  {items.map((item) => (
+    <div key={item.id}>{item.name}</div>
+  ))}
+</InfiniteScroll>

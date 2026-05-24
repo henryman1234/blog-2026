@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    text-decoration: none !important; 
+    background-color: #e6e6ff;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+.animatedButton {
+    animation-duration: 10000ms;
+}
+
+.ql-container {
+    border: none !important;
+}
+
+.ql-toolar {
+    border: none !important;
+}
+
+.ql-editor {
+    border: none !important;
+}
+/* a {
+    color: inherit !important;
+} */
+
+
